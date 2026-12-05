@@ -28,7 +28,7 @@ export default function Nav() {
       <div className="wrap">
         <nav>
           <div className="logo">
-            vikaliendry<span>.</span>
+            vikaliendry a<span>.</span>
           </div>
 
           <button
