@@ -1,69 +1,173 @@
-import Image from "next/image";
+import { LINKEDIN_URL, codeLines, jobs, skills, storeLinks } from "./data";
+import Nav from "./Nav";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <Nav />
+
+      <main className="wrap">
+        <div className="hero">
+          <div className="hgrid">
+            <div>
+              <span className="pill"><span className="dot" />Based in Jakarta</span>
+              <h1>
+                Hi, I’m Vikaliendry.<br />
+                <span className="grad">Frontend Developer.</span>
+              </h1>
+              <p className="lead">
+                Frontend Developer with nearly 3 years of experience building web and mobile
+                applications using React.js, Next.js, and React Native.
+              </p>
+              <div>
+                <a className="btn b1" href="#projects">See my work →</a>
+                <a className="btn b2" href="#contact">Get in touch</a>
+              </div>
+            </div>
+            <div className="code" aria-hidden="true">
+              <div className="dots"><i /><i /><i /><span>developer.js</span></div>
+              <pre>
+                <span className="k">const</span> developer = {"{"}
+                {"\n"}
+                {codeLines.map(([key, value], i) => (
+                  <span key={key}>
+                    {"  "}{key}: <span className="s">{value}</span>
+                    {i < codeLines.length - 1 ? "," : ""}
+                    {"\n"}
+                  </span>
+                ))}
+                {"};"}
+              </pre>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
+
+        <section id="about">
+          <div className="eyebrow">About</div>
+          <h2>Turning requirements into clean interfaces.</h2>
+          <div className="about">
+            <div>
+              <p>
+                I’m a Frontend Developer at PT Pharos Indonesia. I turn business requirements into
+                responsive, user-friendly interfaces, build reusable components, integrate REST
+                APIs, and implement real-time features with WebSocket.
+              </p>
+              <p>
+                I enjoy solving technical problems with my team. Right now I’m strengthening my
+                TypeScript and backend skills, because I want to grow into a Fullstack Developer.
+              </p>
+            </div>
+            <div className="card">
+              <h3>Currently</h3>
+              <p><b>Building:</b> web and mobile apps at PT Pharos Indonesia</p>
+              <p><b>Learning:</b> TypeScript, Node.js, SQL</p>
+              <p><b>Next:</b> personal web and mobile projects</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills">
+          <div className="eyebrow">Skills</div>
+          <h2>What I work with.</h2>
+          <div className="bento">
+            {skills.map((s) => (
+              <div className="card" key={s.group}>
+                <h3>{s.group}</h3>
+                {s.items.map((item) => (
+                  <span className="chip" key={item}>{item}</span>
+                ))}
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="projects">
+          <div className="eyebrow">Projects</div>
+          <h2>Selected work.</h2>
+          <div className="card feat">
+            <span className="tag">LIVE PRODUCT · WEB + MOBILE</span>
+            <h3>Century Marketplace</h3>
+            <p>
+              An e-commerce platform for browsing and purchasing pharmaceutical products, available
+              on web, Android, and iOS. It includes a consultation feature where customers chat
+              with doctors in real time.
+            </p>
+            <p>
+              <b>My role:</b> frontend developer for both the web app (Next.js) and the mobile app
+              (React Native). I build features, responsive interfaces, and reusable components,
+              integrate REST APIs, and implement real-time chat with WebSocket.
+            </p>
+            <div>
+              {["Next.js", "React Native", "WebSocket", "REST APIs"].map((t) => (
+                <span className="chip" key={t}>{t}</span>
+              ))}
+            </div>
+            <div style={{ marginTop: 12 }}>
+              {storeLinks.map((l) => (
+                <a className="btn b1" key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">
+                  {l.label} ↗
+                </a>
+              ))}
+            </div>
+          </div>
+          <div className="two">
+            <div className="card soon">
+              <span className="tag">COMING SOON</span>
+              <h3>Personal web project</h3>
+              <p>Built with Next.js and TypeScript.</p>
+            </div>
+            <div className="card soon">
+              <span className="tag">COMING SOON</span>
+              <h3>Personal mobile project</h3>
+              <p>Built with Expo and TypeScript.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="experience">
+          <div className="eyebrow">Experience</div>
+          <h2>Where I’ve worked.</h2>
+          <div className="tl">
+            {jobs.map((job) => (
+              <div className="job" key={job.period}>
+                <h3>{job.title} <small>· {job.type}</small></h3>
+                <small>{job.company} · {job.period}</small>
+                <ul>
+                  {job.points.map((p) => <li key={p}>{p}</li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <a className="btn b2" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+            View full experience on LinkedIn ↗
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+        </section>
+
+        <section id="education">
+          <div className="eyebrow">Education</div>
+          <h2>Where I studied.</h2>
+          <div className="card">
+            <b style={{ fontSize: 18 }}>Universitas Tarumanagara</b>
+            <div className="muted">Bachelor of Information Systems · Aug 2021 – Jan 2025 · GPA 3.89</div>
+            <p className="muted" style={{ margin: "12px 0 0" }}>
+              Focused on information systems, software development, database concepts, and
+              technology-driven business solutions.
+            </p>
+          </div>
+        </section>
+
+        <section id="contact" style={{ paddingTop: 0 }}>
+          <div className="card cta">
+            <h2>Let’s build something together.</h2>
+            <p>Feel free to reach out to collaborate, share ideas, or just say hi.</p>
+            <a className="btn b1" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+              Connect on LinkedIn ↗
+            </a>
+          </div>
+        </section>
       </main>
-    </div>
+
+      <footer>© 2026 Vikaliendry Nathayana</footer>
+    </>
   );
 }
