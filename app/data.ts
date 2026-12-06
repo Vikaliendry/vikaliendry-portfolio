@@ -9,6 +9,7 @@ export type Job = {
   points: string[];
 };
 export type StoreLink = { label: string; href: string };
+export type Screenshot = { src: string; alt: string };
 
 export const LINKEDIN_URL =
   "https://www.linkedin.com/in/vikaliendry-nathayana/";
@@ -67,5 +68,20 @@ export const jobs: Job[] = [
       "Integrated REST APIs and collaborated with the development team to deliver new features.",
       "Gained hands-on experience with React, Next.js, and modern frontend development practices.",
     ],
+  },
+];
+
+export const screenshots: Screenshot[] = [
+  {
+    src: "/Project1/Gambar1.jpg",
+    alt: "Century Marketplace mobile app, screen 1",
+  },
+  {
+    src: "/Project1/Gambar2.jpg",
+    alt: "Century Marketplace mobile app, screen 2",
+  },
+  {
+    src: "/Project1/Gambar3.jpg",
+    alt: "Century Marketplace mobile app, screen 3",
   },
 ];
