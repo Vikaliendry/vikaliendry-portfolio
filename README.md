@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio
 
-## Getting Started
+Personal portfolio website of **Vikaliendry Nathayana**, a Frontend Developer based in Jakarta.
 
-First, run the development server:
+🔗 **Live site:** [vikaliendry-portfolio.vercel.app](https://vikaliendry-portfolio.vercel.app)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## About
+
+A single-page portfolio that presents my background, skills, selected work, and contact details. I built it with Next.js and TypeScript, both to showcase my work and to practice TypeScript in a real project.
+
+## Features
+
+- Responsive layout for desktop and mobile, with a hamburger menu on small screens
+- Light and dark mode: follows the device setting, with a manual toggle that is remembered
+- Scroll animations, an active navigation indicator, and a scroll progress bar
+- Phone-frame screenshot gallery with a full-screen viewer
+- Copy-to-clipboard email button
+- Auto-generated social preview image (Open Graph)
+- Respects `prefers-reduced-motion`
+- Visitor analytics with Vercel Analytics
+
+## Tech stack
+
+- [Next.js](https://nextjs.org) (App Router)
+- [TypeScript](https://www.typescriptlang.org)
+- Plain CSS, with CSS variables for theming
+- [Vercel](https://vercel.com) for hosting and analytics
+
+## Project structure
+
+```
+app/
+├── data.ts               # All content (skills, jobs, links) and its types
+├── page.tsx              # Page layout
+├── layout.tsx            # Fonts, metadata, theme script
+├── globals.css           # Styles
+├── Nav.tsx               # Navigation, active section, progress bar
+├── ThemeToggle.tsx       # Light/dark toggle
+├── Reveal.tsx            # Scroll-in animation
+├── Screenshots.tsx       # Screenshot gallery and viewer
+├── CopyEmail.tsx         # Copy email button
+└── opengraph-image.tsx   # Social preview image
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Run locally
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+git clone https://github.com/Vikaliendry/vikaliendry-portfolio.git
+cd vikaliendry-portfolio
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Then open [http://localhost:3000](http://localhost:3000).
 
-## Learn More
+## Editing content
 
-To learn more about Next.js, take a look at the following resources:
+Most text lives in `app/data.ts`, so it can be updated without touching the layout.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The site is deployed on Vercel. Every push to `main` triggers a new deployment automatically.
 
-## Deploy on Vercel
+## Contact
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- LinkedIn: [vikaliendry-nathayana](https://www.linkedin.com/in/vikaliendry-nathayana/)
+- GitHub: [@Vikaliendry](https://github.com/Vikaliendry)
