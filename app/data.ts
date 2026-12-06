@@ -5,6 +5,8 @@ export type Job = { title: string; type: string; company: string; period: string
 export type StoreLink = { label: string; href: string };
 
 export const LINKEDIN_URL = "https://www.linkedin.com/in/vikaliendry-nathayana/";
+export const GITHUB_URL = "https://github.com/Vikaliendry";
+export const EMAIL = "vikalliendry14@gmail.com"; // isi emailmu, contoh: "nama@gmail.com"
 
 export const codeLines: [string, string][] = [
   ["name", '"Vikaliendry"'],

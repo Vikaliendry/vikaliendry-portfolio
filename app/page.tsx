@@ -1,4 +1,13 @@
-import { LINKEDIN_URL, codeLines, jobs, skills, storeLinks } from "./data";
+import {
+  EMAIL,
+  GITHUB_URL,
+  LINKEDIN_URL,
+  codeLines,
+  jobs,
+  skills,
+  storeLinks,
+} from "./data";
+import CopyEmail from "./CopyEmail";
 import Nav from "./Nav";
 
 export default function Home() {
@@ -10,28 +19,43 @@ export default function Home() {
         <div className="hero">
           <div className="hgrid">
             <div>
-              <span className="pill"><span className="dot" />Based in Jakarta</span>
+              <span className="pill">
+                <span className="dot" />
+                Based in Jakarta
+              </span>
               <h1>
-                Hi, I’m Vikaliendry.<br />
+                Hi, I’m Vikaliendry.
+                <br />
                 <span className="grad">Frontend Developer.</span>
               </h1>
               <p className="lead">
-                Frontend Developer with nearly 3 years of experience building web and mobile
-                applications using React.js, Next.js, and React Native.
+                Frontend Developer with nearly 3 years of experience building
+                web and mobile applications using React.js, Next.js, and React
+                Native.
               </p>
               <div>
-                <a className="btn b1" href="#projects">See my work →</a>
-                <a className="btn b2" href="#contact">Get in touch</a>
+                <a className="btn b1" href="#projects">
+                  See my work →
+                </a>
+                <a className="btn b2" href="#contact">
+                  Get in touch
+                </a>
               </div>
             </div>
             <div className="code" aria-hidden="true">
-              <div className="dots"><i /><i /><i /><span>developer.js</span></div>
+              <div className="dots">
+                <i />
+                <i />
+                <i />
+                <span>developer.js</span>
+              </div>
               <pre>
                 <span className="k">const</span> developer = {"{"}
                 {"\n"}
                 {codeLines.map(([key, value], i) => (
                   <span key={key}>
-                    {"  "}{key}: <span className="s">{value}</span>
+                    {"  "}
+                    {key}: <span className="s">{value}</span>
                     {i < codeLines.length - 1 ? "," : ""}
                     {"\n"}
                   </span>
@@ -48,20 +72,28 @@ export default function Home() {
           <div className="about">
             <div>
               <p>
-                I’m a Frontend Developer at PT Pharos Indonesia. I turn business requirements into
-                responsive, user-friendly interfaces, build reusable components, integrate REST
-                APIs, and implement real-time features with WebSocket.
+                I’m a Frontend Developer at PT Pharos Indonesia. I turn business
+                requirements into responsive, user-friendly interfaces, build
+                reusable components, integrate REST APIs, and implement
+                real-time features with WebSocket.
               </p>
               <p>
-                I enjoy solving technical problems with my team. Right now I’m strengthening my
-                TypeScript and backend skills, because I want to grow into a Fullstack Developer.
+                I enjoy solving technical problems with my team. Right now I’m
+                strengthening my TypeScript and backend skills, because I want
+                to grow into a Fullstack Developer.
               </p>
             </div>
             <div className="card">
               <h3>Currently</h3>
-              <p><b>Building:</b> web and mobile apps at PT Pharos Indonesia</p>
-              <p><b>Learning:</b> TypeScript, Node.js, SQL</p>
-              <p><b>Next:</b> personal web and mobile projects</p>
+              <p>
+                <b>Building:</b> web and mobile apps at PT Pharos Indonesia
+              </p>
+              <p>
+                <b>Learning:</b> TypeScript, Node.js, SQL
+              </p>
+              <p>
+                <b>Next:</b> personal web and mobile projects
+              </p>
             </div>
           </div>
         </section>
@@ -74,7 +106,9 @@ export default function Home() {
               <div className="card" key={s.group}>
                 <h3>{s.group}</h3>
                 {s.items.map((item) => (
-                  <span className="chip" key={item}>{item}</span>
+                  <span className="chip" key={item}>
+                    {item}
+                  </span>
                 ))}
               </div>
             ))}
@@ -88,38 +122,38 @@ export default function Home() {
             <span className="tag">LIVE PRODUCT · WEB + MOBILE</span>
             <h3>Century Marketplace</h3>
             <p>
-              An e-commerce platform for browsing and purchasing pharmaceutical products, available
-              on web, Android, and iOS. It includes a consultation feature where customers chat
-              with doctors in real time.
+              An e-commerce platform for browsing and purchasing pharmaceutical
+              products, available on web, Android, and iOS. It includes a
+              consultation feature where customers chat with doctors in real
+              time.
             </p>
             <p>
-              <b>My role:</b> frontend developer for both the web app (Next.js) and the mobile app
-              (React Native). I build features, responsive interfaces, and reusable components,
-              integrate REST APIs, and implement real-time chat with WebSocket.
+              <b>My role:</b> frontend developer for both the web app (Next.js)
+              and the mobile app (React Native). I build features, responsive
+              interfaces, and reusable components, integrate REST APIs, and
+              implement real-time chat with WebSocket.
             </p>
             <div>
-              {["Next.js", "React Native", "WebSocket", "REST APIs"].map((t) => (
-                <span className="chip" key={t}>{t}</span>
-              ))}
+              {["Next.js", "React Native", "WebSocket", "REST APIs"].map(
+                (t) => (
+                  <span className="chip" key={t}>
+                    {t}
+                  </span>
+                ),
+              )}
             </div>
             <div style={{ marginTop: 12 }}>
               {storeLinks.map((l) => (
-                <a className="btn b1" key={l.label} href={l.href} target="_blank" rel="noopener noreferrer">
+                <a
+                  className="btn b1"
+                  key={l.label}
+                  href={l.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   {l.label} ↗
                 </a>
               ))}
-            </div>
-          </div>
-          <div className="two">
-            <div className="card soon">
-              <span className="tag">COMING SOON</span>
-              <h3>Personal web project</h3>
-              <p>Built with Next.js and TypeScript.</p>
-            </div>
-            <div className="card soon">
-              <span className="tag">COMING SOON</span>
-              <h3>Personal mobile project</h3>
-              <p>Built with Expo and TypeScript.</p>
             </div>
           </div>
         </section>
@@ -130,15 +164,26 @@ export default function Home() {
           <div className="tl">
             {jobs.map((job) => (
               <div className="job" key={job.period}>
-                <h3>{job.title} <small>· {job.type}</small></h3>
-                <small>{job.company} · {job.period}</small>
+                <h3>
+                  {job.title} <small>· {job.type}</small>
+                </h3>
+                <small>
+                  {job.company} · {job.period}
+                </small>
                 <ul>
-                  {job.points.map((p) => <li key={p}>{p}</li>)}
+                  {job.points.map((p) => (
+                    <li key={p}>{p}</li>
+                  ))}
                 </ul>
               </div>
             ))}
           </div>
-          <a className="btn b2" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+          <a
+            className="btn b2"
+            href={LINKEDIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             View full experience on LinkedIn ↗
           </a>
         </section>
@@ -148,10 +193,12 @@ export default function Home() {
           <h2>Where I studied.</h2>
           <div className="card">
             <b style={{ fontSize: 18 }}>Universitas Tarumanagara</b>
-            <div className="muted">Bachelor of Information Systems · Aug 2021 – Jan 2025 · GPA 3.89</div>
+            <div className="muted">
+              Bachelor of Information Systems · Aug 2021 – Jan 2025 · GPA 3.89
+            </div>
             <p className="muted" style={{ margin: "12px 0 0" }}>
-              Focused on information systems, software development, database concepts, and
-              technology-driven business solutions.
+              Focused on information systems, software development, database
+              concepts, and technology-driven business solutions.
             </p>
           </div>
         </section>
@@ -159,10 +206,29 @@ export default function Home() {
         <section id="contact" style={{ paddingTop: 0 }}>
           <div className="card cta">
             <h2>Let’s build something together.</h2>
-            <p>Feel free to reach out to collaborate, share ideas, or just say hi.</p>
-            <a className="btn b1" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
-              Connect on LinkedIn ↗
-            </a>
+            <p>
+              Feel free to reach out to collaborate, share ideas, or just say
+              hi.
+            </p>
+            <div>
+              <a
+                className="btn b1"
+                href={LINKEDIN_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Connect on LinkedIn ↗
+              </a>
+              <a
+                className="btn b2"
+                href={GITHUB_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub ↗
+              </a>
+              {EMAIL && <CopyEmail email={EMAIL} />}
+            </div>
           </div>
         </section>
       </main>

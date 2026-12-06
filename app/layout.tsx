@@ -9,9 +9,17 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://vikaliendry-portfolio.vercel.app"),
   title: "Vikaliendry Nathayana | Frontend Developer",
   description:
     "Portfolio of Vikaliendry Nathayana, a Frontend Developer building web and mobile applications with React.js, Next.js, and React Native.",
+  openGraph: {
+    title: "Vikaliendry Nathayana | Frontend Developer",
+    description:
+      "Frontend Developer building web and mobile applications with React.js, Next.js, and React Native.",
+    type: "website",
+    siteName: "Vikaliendry Nathayana",
+  },
 };
 
 export const viewport: Viewport = {

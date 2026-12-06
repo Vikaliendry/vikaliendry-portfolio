@@ -519,3 +519,27 @@ footer {
     height: 260px;
   }
 }
+
+/* Perbaikan teks Education: aturan ".card > p" sebelumnya menimpa warna .muted */
+.card > .muted {
+  color: var(--muted);
+}
+
+/* Garis timeline berhenti di item terakhir, tidak menyambung ke tombol */
+.job:last-child {
+  padding-bottom: 0;
+}
+.tl {
+  margin-bottom: 28px;
+}
+
+/* Tombol email (elemen <button>) mengikuti font situs */
+button.btn {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Tombol di kartu kontak rapi di tengah saat membungkus baris */
+.cta .btn {
+  margin: 0 5px 10px;
+}
