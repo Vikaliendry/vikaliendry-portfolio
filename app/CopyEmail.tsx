@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { CheckIcon, MailIcon } from "./Icons";
 
 export default function CopyEmail({ email }: { email: string }) {
   const [copied, setCopied] = useState(false);
@@ -16,13 +17,19 @@ export default function CopyEmail({ email }: { email: string }) {
   }
 
   return (
-    <button
-      type="button"
-      className="btn b2"
-      onClick={copy}
-      aria-label={`Copy email ${email}`}
-    >
-      {copied ? "Copied ✓" : email}
-    </button>
+    <>
+      <button
+        type="button"
+        className={`icon-btn${copied ? " done" : ""}`}
+        onClick={copy}
+        aria-label="Copy email address"
+        title={copied ? "Copied!" : "Copy email"}
+      >
+        {copied ? <CheckIcon /> : <MailIcon />}
+      </button>
+      <span className="sr-only" role="status">
+        {copied ? "Email address copied" : ""}
+      </span>
+    </>
   );
 }

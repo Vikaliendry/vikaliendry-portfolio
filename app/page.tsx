@@ -12,6 +12,7 @@ import CopyEmail from "./CopyEmail";
 import Nav from "./Nav";
 import Reveal from "./Reveal";
 import Screenshots from "./Screenshots";
+import { GitHubIcon, LinkedInIcon } from "./Icons";
 
 export default function Home() {
   return (
@@ -223,6 +224,23 @@ export default function Home() {
           </Reveal>
         </section>
 
+        {/* <section id="approach">
+          <Reveal>
+            <div className="approach">
+              <blockquote className="quote">
+                <span className="grad">
+                  "Understand the problem. Build the solution. Improve
+                  continuously."
+                </span>
+              </blockquote>
+              <p className="muted">
+                I build clear, reliable interfaces, and keep refining them as I
+                learn.
+              </p>
+            </div>
+          </Reveal>
+        </section> */}
+
         <section id="contact" style={{ paddingTop: 0 }}>
           <Reveal>
             <div className="card cta">
@@ -231,22 +249,26 @@ export default function Home() {
                 Feel free to reach out to collaborate, share ideas, or just say
                 hi.
               </p>
-              <div>
+              <div className="icons">
                 <a
-                  className="btn b1"
+                  className="icon-btn"
                   href={LINKEDIN_URL}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
                 >
-                  Connect on LinkedIn ↗
+                  <LinkedInIcon />
                 </a>
                 <a
-                  className="btn b2"
+                  className="icon-btn"
                   href={GITHUB_URL}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  title="GitHub"
                 >
-                  GitHub ↗
+                  <GitHubIcon />
                 </a>
                 {EMAIL && <CopyEmail email={EMAIL} />}
               </div>
