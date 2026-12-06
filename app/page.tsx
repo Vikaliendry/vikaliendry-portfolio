@@ -72,15 +72,17 @@ export default function Home() {
           <div className="about">
             <div>
               <p>
-                I’m a Frontend Developer at PT Pharos Indonesia. I turn business
-                requirements into responsive, user-friendly interfaces, build
-                reusable components, integrate REST APIs, and implement
-                real-time features with WebSocket.
+                I’m a Frontend Developer at PT Pharos Indonesia, focused on
+                building responsive, user-friendly web and mobile applications.
+                I translate business requirements into practical solutions
+                through reusable components, REST API integration, and real-time
+                features using WebSocket.
               </p>
               <p>
-                I enjoy solving technical problems with my team. Right now I’m
-                strengthening my TypeScript and backend skills, because I want
-                to grow into a Fullstack Developer.
+                I enjoy collaborating with teams to solve technical challenges
+                and deliver meaningful solutions. Currently, I’m expanding my
+                knowledge of TypeScript and backend development as I work toward
+                becoming a Fullstack Developer.
               </p>
             </div>
             <div className="card">
@@ -122,16 +124,18 @@ export default function Home() {
             <span className="tag">LIVE PRODUCT · WEB + MOBILE</span>
             <h3>Century Marketplace</h3>
             <p>
-              An e-commerce platform for browsing and purchasing pharmaceutical
-              products, available on web, Android, and iOS. It includes a
-              consultation feature where customers chat with doctors in real
-              time.
+              A multi-platform e-commerce application that allows customers to
+              browse and purchase pharmaceutical products across web, Android,
+              and iOS. The platform also features real-time doctor
+              consultations, enabling customers to communicate directly with
+              healthcare professionals.
             </p>
             <p>
-              <b>My role:</b> frontend developer for both the web app (Next.js)
-              and the mobile app (React Native). I build features, responsive
-              interfaces, and reusable components, integrate REST APIs, and
-              implement real-time chat with WebSocket.
+              <b>My role:</b> Frontend Developer responsible for both
+              web (Next.js) and mobile (React Native) development. I develop
+              features, build responsive interfaces and reusable components,
+              integrate REST APIs, and implement real-time communication using
+              WebSocket.
             </p>
             <div>
               {["Next.js", "React Native", "WebSocket", "REST APIs"].map(
