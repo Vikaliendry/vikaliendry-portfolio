@@ -22,6 +22,21 @@ export const metadata: Metadata = {
       "Frontend Developer building web and mobile applications with React.js, Next.js, and React Native.",
     type: "website",
     siteName: "Vikaliendry Nathayana",
+    images: [
+      {
+        url: "/portfolio-thumbnail.png",
+        width: 1200,
+        height: 627,
+        alt: "Vikaliendry Nathayana, Frontend Developer",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vikaliendry Nathayana | Frontend Developer",
+    description:
+      "Frontend Developer building web and mobile applications with React.js, Next.js, and React Native.",
+    images: ["/portfolio-thumbnail.png"],
   },
 };
 
